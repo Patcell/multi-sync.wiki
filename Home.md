@@ -26,6 +26,8 @@ _**2. Add new rule**_
 _**3. Publish rule**_
 - At add new rule screen, click Publish
 - The plugin will load categories from Target Site (category target site)
+![](https://github.com/Patcell/multi-sync/blob/master/category%20target%20site.png)
+
 - Choose categories you want to sync to specific category on target site
 - Choose status after sync
 - Enable "Keep published time" if you want to keep published time of the posts of your site
