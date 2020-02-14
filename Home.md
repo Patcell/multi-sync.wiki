@@ -19,6 +19,7 @@ Go to WordPress Admin Area: Menu > Users > All Users
 
 _**2. Add new rule**_
 ![](https://github.com/Patcell/multi-sync/blob/master/Add%20new%20rule.png)
+- Choose a name for this rule
 - Input URL 
 - Input admin username (target site)
 - Input generated password at step 1
@@ -31,4 +32,10 @@ _**3. Publish rule**_
 - Choose categories you want to sync to specific category on target site
 - Choose status after sync
 - Enable "Keep published time" if you want to keep published time of the posts of your site
+
+_**4. Enable rule**_
+![](https://github.com/Patcell/multi-sync/blob/master/List%20rule.png)
+- Click to the rule in the list or click "edit"
+- Turn on "enable" option
+![](https://github.com/Patcell/multi-sync/blob/master/enable.png) 
 
