@@ -4,6 +4,26 @@
 
 **Document guide for using Multi Sync**
 
-_**1. **_
-- Go to 
-- Edit 
+_**1. Install plugin "Application Passwords" at target site**_
+
+- Access to target site and install "Application Passwords" plugin
+![](https://github.com/Patcell/multi-sync/blob/master/App.png)
+- At the target:
+Go to WordPress Admin Area: Menu > Users > All Users
+--> Choose Edit from 1 admin user, scroll at bottom of the page, you will se an area named "Application Passwords"
+--> Input "New Application Password Name": ex: sync
+--> Click "Add New", save the generated password. It's similar to "r0NW vqP1 H1Ci tB7P 4Z0r vD5U". Be sure to save this in a safe location. You will not be able to retrieve it.
+
+_**2. Add new rule**_
+![](https://github.com/Patcell/multi-sync/blob/master/Add%20new%20rule.png)
+- Input URL 
+- Input admin username (target site)
+- Input generated password at step 1
+
+_**3. Publish rule**_
+- At add new rule screen, click Publish
+- The plugin will load categories from Target Site (category target site)
+- Choose categories you want to sync to specific category on target site
+- Choose status after sync
+- Enable "Keep published time" if you want to keep published time of the posts of your site
+
