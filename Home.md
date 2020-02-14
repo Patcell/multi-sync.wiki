@@ -2,7 +2,7 @@
 
 **https://patcell.com/**
 
-**Document guide for using Multi Sync*
+**Document guide for using Multi Sync**
 
 _**1. **_
 - Go to 
