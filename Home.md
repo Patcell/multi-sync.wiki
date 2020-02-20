@@ -76,6 +76,7 @@ _**4. Enable rule**_
 ----------------------
 
 _**Everything is ok now for automatically sync**_
+
 Whenever a post is created at main site, the new post will be synced to target site
 
 ----------------------
