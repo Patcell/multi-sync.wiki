@@ -2,12 +2,12 @@
 
 **https://patcell.com/**
 
-This plugin use to sync content from your site to target site. 
-You can:
-- Sell or distribute your content to other sites automatically
-- Migrate your web to new version with a few clicks
-- Sync content from Staging, Test Environment to Production environment
-- Update your satellite sites (sub-sites) from main site
+_This plugin use to sync content from your site to target site. _
+_You can:_
+_- Sell or distribute your content to other sites automatically_
+_- Migrate your web to new version with a few clicks_
+_- Sync content from Staging, Test Environment to Production environment_
+_- Update your satellite sites (sub-sites) from main site_
 
 _We use WordPress API to sync, no need to enable multisite network. _
 
