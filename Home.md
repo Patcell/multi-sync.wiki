@@ -2,7 +2,7 @@
 
 **https://patcell.com/**
 
-_This plugin use to sync content from your site to target site. _
+_This plugin use to sync content from your site to target site _
 
 _You can:_
 
@@ -14,7 +14,7 @@ _- Sync content from Staging, Test Environment to Production environment_
 
 _- Update your satellite sites (sub-sites) from main site_
 
-_We use WordPress API to sync, no need to enable multisite network. _
+_We use WordPress API to sync, no need to enable multisite network _
 
 
 **Document guide for using Multi Sync**
