@@ -8,13 +8,13 @@ _This plugin use to sync content from your site (main site) to target site_
 
 **You can:**
 
-_- Sell or distribute your content to other sites automatically_
+_- Sell or distribute your content to other sites **automatically**_
 
 _- Migrate your web to new version with a few clicks_
 
 _- Sync content from Staging, Test Environment to Production environment_
 
-_- Update your satellite sites (sub-sites) from main site automatically_
+_- Update your satellite sites (sub-sites) from main site **automatically**_
 
 _- And more_
 
