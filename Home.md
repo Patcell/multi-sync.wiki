@@ -30,7 +30,7 @@ _And more_
 
 _**1. Install plugin "Application Passwords" at target site**_
 
-Target site is needed to install this plugin to allow connect via Rest API. 
+Target site is needed to install this plugin to allow connecting via Rest API. 
 
 - Access to target site and install "Application Passwords" plugin
 
