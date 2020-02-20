@@ -73,6 +73,7 @@ _**4. Enable rule**_
 
 ![](https://github.com/Patcell/multi-sync/blob/master/enable.png) 
 
+_**Remember**_ _click "Update" button when you change any options_
 ----------------------
 
 _**Everything is ok now for automatically sync**_
