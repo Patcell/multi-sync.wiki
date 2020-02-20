@@ -16,7 +16,7 @@ _- Sync content from Staging, Test Environment to Production environment_
 
 _- Update your satellite sites (sub-sites) from main site_
 
-_And more_
+_-And more_
 
 **_We use WordPress API to sync, no need to enable multisite network_**
 
