@@ -14,7 +14,7 @@ _- Migrate your web to new version with a few clicks_
 
 _- Sync content from Staging, Test Environment to Production environment_
 
-_- Update your satellite sites (sub-sites) from main site_
+_- Update your satellite sites (sub-sites) from main site automatically_
 
 _- And more_
 
