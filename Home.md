@@ -2,6 +2,8 @@
 
 **https://patcell.com/**
 
+![](https://github.com/Patcell/multi-sync/blob/master/menu.png)
+
 _This plugin use to sync content from your site (main site) to target site_
 
 _You can:_
@@ -60,4 +62,20 @@ _**4. Enable rule**_
 - Click to the rule in the list or click "edit"
 - Turn on "enable" option
 ![](https://github.com/Patcell/multi-sync/blob/master/enable.png) 
+
+_**Everything is ok now for automatically sync**_
+Whenever a post is created at main site, the new post will be synced to target site
+
+_**5. Manual Sync**_
+![](https://github.com/Patcell/multi-sync/blob/master/manual.png)
+- Enable manual option
+- Choose "From Date" and "To Date"
+- Choose "Time each Manual Sync (Second)": interval for every post sync
+- Click "Sync Target Site"
+
+_**6. Others**_
+- Logs
+- Export / Import rule
+- Options
+
 
