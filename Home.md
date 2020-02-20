@@ -16,9 +16,11 @@ _- Update your satellite sites (sub-sites) from main site_
 
 **_We use WordPress API to sync, no need to enable multisite network_**
 
-**2 sync modes**
+**Sync modes**
 - Automatic: Auto sync posts from main site to target site whenever a new post is created
 - Manual: choose date range (from date, to date) to sync to target site
+
+----------------------
 
 **Document guide for using Multi Sync**
 
