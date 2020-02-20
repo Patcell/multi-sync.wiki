@@ -73,8 +73,12 @@ _**4. Enable rule**_
 
 ![](https://github.com/Patcell/multi-sync/blob/master/enable.png) 
 
+----------------------
+
 _**Everything is ok now for automatically sync**_
 Whenever a post is created at main site, the new post will be synced to target site
+
+----------------------
 
 _**5. Manual Sync**_
 
