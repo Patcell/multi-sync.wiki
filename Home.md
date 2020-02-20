@@ -6,7 +6,7 @@
 
 _This plugin use to sync content from your site (main site) to target site_
 
-_You can:_
+**You can:**
 
 _- Sell or distribute your content to other sites automatically_
 
@@ -15,6 +15,7 @@ _- Migrate your web to new version with a few clicks_
 _- Sync content from Staging, Test Environment to Production environment_
 
 _- Update your satellite sites (sub-sites) from main site_
+_And more_
 
 **_We use WordPress API to sync, no need to enable multisite network_**
 
