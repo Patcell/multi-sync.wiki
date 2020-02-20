@@ -2,9 +2,21 @@
 
 **https://patcell.com/**
 
+This plugin use to sync content from your site to target site. 
+You can:
+- Sell or distribute your content to other sites automatically
+- Migrate your web to new version with a few clicks
+- Sync content from Staging, Test Environment to Production environment
+- Update your satellite sites (sub-sites) from main site
+
+_We use WordPress API to sync, no need to enable multisite network. _
+
+
 **Document guide for using Multi Sync**
 
 _**1. Install plugin "Application Passwords" at target site**_
+
+Target site is needed to install this plugin to allow connect via Rest API. 
 
 - Access to target site and install "Application Passwords" plugin
 ![](https://github.com/Patcell/multi-sync/blob/master/App.png)
